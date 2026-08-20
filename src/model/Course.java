@@ -1,14 +1,6 @@
 package model;
 
 public class Course {
-    // ENUMS internos
-    public enum DifficultyLevel {
-        BEGINNER, INTERMEDIATE, ADVANCED
-    }
-
-    public enum CourseStatus {
-        ACTIVE, INACTIVE
-    }
 
     // Atributos principais
     private String title;
