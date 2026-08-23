@@ -2,10 +2,9 @@ package util;
 
 import java.lang.reflect.Field;
 import java.util.Collection;
-import java.util.stream.Collectors;
 
 public class GenericCsvExporter {
-    
+
     public static <T> String exportToCsv(Collection<T> items, String[] fieldsToExport) {
         if (items == null || items.isEmpty()) {
             return "Nenhum dado para exportar.";

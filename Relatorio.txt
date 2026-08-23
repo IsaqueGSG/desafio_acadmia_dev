@@ -1,0 +1,53 @@
+﻿# Relatório de Desenvolvimento do Projeto Java
+
+
+1. Progresso
+
+
+Durante o desenvolvimento do projeto, 
+conseguimos realizar a separação das classes que compõem o sistema, 
+buscando organizar melhor as responsabilidades de cada parte da aplicação. 
+Também foi implementado o preenchimento automático das informações, 
+facilitando o processo de inserção e utilização dos dados no sistema.
+
+
+Essas implementações permitiram avançar na estruturação do projeto e estabelecer 
+uma base para o funcionamento das principais funcionalidades desenvolvidas.
+
+
+2. Dificuldades e Impedimentos
+
+
+A principal dificuldade encontrada durante o desenvolvimento foi a separação adequada das classes 
+e a definição da forma como elas deveriam se relacionar. Como algumas classes possuem dependências 
+ou informações relacionadas a outras, foi necessário analisar com cuidado como organizar essas relações 
+sem comprometer o funcionamento do sistema.
+
+
+Além disso, tivemos dificuldades em lidar com situações nas quais uma alteração em determinada classe 
+poderia afetar outras partes do projeto. Esse foi um dos principais desafios durante a implementação e organização do código.
+
+
+3. Dúvidas Conceituais
+
+
+Não tivemos dúvidas conceituais relevantes que impedissem o avanço do projeto. 
+Os principais conceitos de orientação a objetos necessários para o desenvolvimento 
+foram compreendidos e aplicados de forma suficiente para a implementação das funcionalidades propostas.
+
+
+4. Decisões de Design
+
+
+Durante o desenvolvimento, algumas decisões de design foram tomadas com o objetivo de manter a 
+implementação mais simples e direta. Uma das principais escolhas foi utilizar `String` para representar determinadas informações, 
+em vez de criar diversas classes específicas para cada tipo de dado.
+
+
+Também optamos por trabalhar com uma quantidade menor de classes, porém algumas delas possuem maior complexidade 
+e concentram mais responsabilidades. Essa decisão foi tomada para evitar uma estrutura excessivamente fragmentada, 
+com muitas classes pequenas e interdependentes.
+
+
+Dessa forma, o design adotado priorizou a simplicidade da implementação e a facilidade de compreensão do código, 
+considerando o escopo e as necessidades atuais do projeto.
